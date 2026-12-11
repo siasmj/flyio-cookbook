@@ -46,7 +46,7 @@ gem "concurrent-ruby-ext"
 gem "faker", "~> 3.8", require: false
 
 # For error monitoring
-gem "honeybadger", "~> 6.9"
+gem "honeybadger", "~> 6.10"
 
 # Pin until Rails is cmopatible with v3
 gem "json", "~> 2.21.2"

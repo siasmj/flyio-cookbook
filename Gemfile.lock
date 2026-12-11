@@ -127,7 +127,7 @@ GEM
     herb (0.11.3-x86_64-darwin)
     herb (0.11.3-x86_64-linux-gnu)
     herb (0.11.3-x86_64-linux-musl)
-    honeybadger (6.10.2)
+    honeybadger (6.10.3)
       logger
       ostruct
     i18n (1.15.2)
@@ -397,7 +397,7 @@ DEPENDENCIES
   debug
   faker (~> 3.8)
   herb
-  honeybadger (~> 6.9)
+  honeybadger (~> 6.10)
   importmap-rails
   json (~> 2.21.2)
   lol_dba
@@ -463,7 +463,7 @@ CHECKSUMS
   herb (0.11.3-x86_64-darwin) sha256=f67dc74663fd3247f8cbaaf8d9cd5693b740b785130b336e2f08428beb9f8264
   herb (0.11.3-x86_64-linux-gnu) sha256=a1f5d4b26cb097ce1d6785c7dd24f4551c43cf3d5713d1aa1898f440b86d2799
   herb (0.11.3-x86_64-linux-musl) sha256=af5634e0402d8e552bd5d0b332016852d34967d5d48aa9c432572608fe3070fe
-  honeybadger (6.10.2) sha256=87243bd4eeb9e960f887462bdf384a6084a812a3492ba8247ae287cafe6fda97
+  honeybadger (6.10.3) sha256=76b0ad51d57feaf3838fe46cc5f1c4121e4a4e9a5819055fc6c42b34b5a898d2
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
   importmap-rails (2.2.3) sha256=7101be2a4dc97cf1558fb8f573a718404c5f6bcfe94f304bf1f39e444feeb16a
   io-console (0.9.5) sha256=83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5
