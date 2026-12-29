@@ -118,15 +118,15 @@ GEM
       i18n (>= 1.8.11, < 2)
     globalid (1.5.0)
       activesupport (>= 6.1)
-    herb (0.11.3)
-    herb (0.11.3-aarch64-linux-gnu)
-    herb (0.11.3-aarch64-linux-musl)
-    herb (0.11.3-arm-linux-gnu)
-    herb (0.11.3-arm-linux-musl)
-    herb (0.11.3-arm64-darwin)
-    herb (0.11.3-x86_64-darwin)
-    herb (0.11.3-x86_64-linux-gnu)
-    herb (0.11.3-x86_64-linux-musl)
+    herb (0.12.0)
+    herb (0.12.0-aarch64-linux-gnu)
+    herb (0.12.0-aarch64-linux-musl)
+    herb (0.12.0-arm-linux-gnu)
+    herb (0.12.0-arm-linux-musl)
+    herb (0.12.0-arm64-darwin)
+    herb (0.12.0-x86_64-darwin)
+    herb (0.12.0-x86_64-linux-gnu)
+    herb (0.12.0-x86_64-linux-musl)
     honeybadger (6.10.3)
       logger
       ostruct
@@ -177,15 +177,31 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     nio4r (2.8.1)
-    nokogiri (1.19.8)
+    nokogiri (1.20.0)
       mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
+    nokogiri (1.20.0-aarch64-linux-gnu)
+      racc (~> 1.4)
+    nokogiri (1.20.0-aarch64-linux-musl)
+      racc (~> 1.4)
+    nokogiri (1.20.0-arm-linux-gnu)
+      racc (~> 1.4)
+    nokogiri (1.20.0-arm-linux-musl)
+      racc (~> 1.4)
+    nokogiri (1.20.0-arm64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.20.0-x86_64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.20.0-x86_64-linux-gnu)
+      racc (~> 1.4)
+    nokogiri (1.20.0-x86_64-linux-musl)
       racc (~> 1.4)
     ostruct (0.6.3)
     pagy (43.9.0)
       json
       uri
       yaml
-    parallel (2.3.0)
+    parallel (2.3.1)
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
@@ -261,7 +277,7 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.4.0)
+    rbs (4.4.1)
       logger
       prism (>= 1.6.0)
       tsort
@@ -275,7 +291,7 @@ GEM
       io-console (~> 0.9)
     roda (3.111.0)
       rack
-    rodauth (2.52.1)
+    rodauth (2.53.0)
       roda (>= 2.6.0)
       sequel (>= 4)
     rodauth-model (0.5.0)
@@ -316,7 +332,7 @@ GEM
       rubocop-performance (>= 1.24)
       rubocop-rails (>= 2.30)
     ruby-progressbar (1.13.0)
-    rubyzip (3.9.0)
+    rubyzip (3.10.1)
     securerandom (0.4.1)
     selenium-webdriver (4.55.0)
       base64 (~> 0.2)
@@ -357,7 +373,7 @@ GEM
     xpath (3.2.0)
       nokogiri (~> 1.8)
     yaml (0.4.0)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   aarch64-linux
@@ -438,15 +454,15 @@ CHECKSUMS
   erubi (1.13.1) sha256=a082103b0885dbc5ecf1172fede897f9ebdb745a4b97a5e8dc63953db1ee4ad9
   faker (3.8.0) sha256=c147b308df73a90f27a4fc84f18d4c22ef0ad9c2a64b2b61c86fd0ca71753efc
   globalid (1.5.0) sha256=2b38ddb12f0765feba4a38b71032d8917ee341aaec0931f5d362eb5b192de4a3
-  herb (0.11.3) sha256=9a7e18732354a44fb40e009522243fb24b882346f184c9df411a56cc44e91cd1
-  herb (0.11.3-aarch64-linux-gnu) sha256=cf0ff5ea95df4709c4afe6f5f0c574c5943a7c3eff1b4eee745af77359d2d8b0
-  herb (0.11.3-aarch64-linux-musl) sha256=f0b2cdb5be9f444a55978ac5cf5769da18b6c3ff093c4d43e02d9b0286dc0ea7
-  herb (0.11.3-arm-linux-gnu) sha256=fcbd9c6d38d733d8f57f691c807358fa9bafe9d0d46bdac644ad5502f6ff408a
-  herb (0.11.3-arm-linux-musl) sha256=db0fe7ec45d88c2f3e865b1216ba248edce6a107c5d400252d14d73ddf1190e9
-  herb (0.11.3-arm64-darwin) sha256=2455cb33c85056aee29b72759ac272c63daa77f95c40d15c134b27cb462dfbb6
-  herb (0.11.3-x86_64-darwin) sha256=f67dc74663fd3247f8cbaaf8d9cd5693b740b785130b336e2f08428beb9f8264
-  herb (0.11.3-x86_64-linux-gnu) sha256=a1f5d4b26cb097ce1d6785c7dd24f4551c43cf3d5713d1aa1898f440b86d2799
-  herb (0.11.3-x86_64-linux-musl) sha256=af5634e0402d8e552bd5d0b332016852d34967d5d48aa9c432572608fe3070fe
+  herb (0.12.0) sha256=d342f7c26d4cb09c1a498236f44b480de7549e0b33820a66ce9095360c821bc6
+  herb (0.12.0-aarch64-linux-gnu) sha256=098aa7d0ca1880a9333efde375ac885c448fb7f0776af239d9389bb6c24ec69f
+  herb (0.12.0-aarch64-linux-musl) sha256=9272e06b18b9f2897811ee720d2825bb9a7b8813d8fc157179fa78785bac607a
+  herb (0.12.0-arm-linux-gnu) sha256=abdafcd32c86d14624c2c0acace7e429c94551bc812f8c54ce60de3aecfbd91a
+  herb (0.12.0-arm-linux-musl) sha256=9dad5096d0236c7b0339921c37fe90a7c9ceff92273a28e0dbb03aa17e5341b0
+  herb (0.12.0-arm64-darwin) sha256=a706fa78ebd162c54b5597ea11487427951b6f95f1a470d59210c80eb0e22ef0
+  herb (0.12.0-x86_64-darwin) sha256=37db06f3ea596de26729540173c27b22b668a14841c19f06661fdd6d24df0ac1
+  herb (0.12.0-x86_64-linux-gnu) sha256=c036c80cce9bfcb38917cc23ce774ac52fbdb5e97426d10d5c11407b51318b2a
+  herb (0.12.0-x86_64-linux-musl) sha256=e8afecb7b45b54e41b480d66fc9ddf2ede2791d80e5ac6ae16ae93f62fc90c1f
   honeybadger (6.10.3) sha256=76b0ad51d57feaf3838fe46cc5f1c4121e4a4e9a5819055fc6c42b34b5a898d2
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
   importmap-rails (2.2.3) sha256=7101be2a4dc97cf1558fb8f573a718404c5f6bcfe94f304bf1f39e444feeb16a
@@ -470,10 +486,18 @@ CHECKSUMS
   net-protocol (0.4.0) sha256=f9f90c8c6f64794a45160bf422177a336db12809de3beeeaa26b88fcd2e8c853
   net-smtp (0.5.2) sha256=35103cc04d6b2d94632f9928ede07483c24b70b9c0db1f231fea43909b678f3c
   nio4r (2.8.1) sha256=7ca970108771a5e390395774201714678765f8f7d887dfdc460c517cad465709
-  nokogiri (1.19.8) sha256=b0ad8493e2cadfa57aa0491661e163290e1620666d696b3ef046e1cf8e9c3f00
+  nokogiri (1.20.0) sha256=7bf9df9f77579df2bb055b9dbf047ab1cdf3a5bc5e4d344f88c0b525959aea9e
+  nokogiri (1.20.0-aarch64-linux-gnu) sha256=373f9d2e4cae6369758d952cde1b148152d1f154870a8e0ca9e7d642c02dab26
+  nokogiri (1.20.0-aarch64-linux-musl) sha256=938630a907919a08f255e8781bed570ee63cc4bc8facfd2037e432d64d1da411
+  nokogiri (1.20.0-arm-linux-gnu) sha256=a0e279c9489d0cbc034765fd6ca4ec13828c31fca915c64e3b31e8d02edc3e40
+  nokogiri (1.20.0-arm-linux-musl) sha256=cad69eb9d9004451534323e6178b2d843df0649df2cc87e08a125194671d2f8b
+  nokogiri (1.20.0-arm64-darwin) sha256=754e5efe015fe36479de7199f6d52d9c4a8fe948307bdb132079bdae74c7a56a
+  nokogiri (1.20.0-x86_64-darwin) sha256=c1a2e40200ff7b4537e183afe944ecd175afc4b743cb3e3f1adcb01d7f9f3f79
+  nokogiri (1.20.0-x86_64-linux-gnu) sha256=541725837c5a65f43346eb557b2df7b4dbb5f30957c8b8d762fdcb2c1e513f56
+  nokogiri (1.20.0-x86_64-linux-musl) sha256=f42b6175627c577541b600f120265ab380bc3a71884a1d659caa2bb0918962d9
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   pagy (43.9.0) sha256=80f482f24fa3f34860c6dd3b346e1b7f320b1235d4d5346b7e2183967f8ed14a
-  parallel (2.3.0) sha256=f75a3e904101ce6a1ccb6b8dc800cbafd42166d83330192438dcf29395167a6f
+  parallel (2.3.1) sha256=3cec4d2f5dadff562e50599f1f36cab8742e14c346bfc6404fbf645369532bca
   parser (3.3.14.0) sha256=62f8f76af7b919425ee2d811880e9dcb8011ab40bfd59970dfb583141697e58f
   pg (1.7.1) sha256=e03adf331a67554b3123289a562878089f630d434a00c6980098ef54c2a70f42
   pg (1.7.1-aarch64-linux) sha256=0f948a6a3d9d2efe22bbcd85a41d43b7dc2e576da18f6348c014fece0fed6c5b
@@ -509,12 +533,12 @@ CHECKSUMS
   railties (8.1.4.1) sha256=ff2ef4b5a62cbc89811f88be11c776e2ed71b14dd012eae6a494d37994aa9782
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
-  rbs (4.4.0) sha256=4e33e5fb6735a0a0bae8acc726c34f0cc404c47dd0895ec27c0b317f59b5463a
+  rbs (4.4.1) sha256=8a2a1d5c601d2e20561d3a9925a9eb8cdca6480fde5b6ed022e4c325cf3c539a
   rdoc (8.2.0) sha256=c5dd59a5bec8d5eb2fda9e1de9fa9613576039ee42eaf73d209e2fb6cc67d70c
   regexp_parser (2.14.0) sha256=60e5a6d8b164c8d679f4526682ebcba51d6c8e2cd0f372d2999885d46704c476
   reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
   roda (3.111.0) sha256=15b3c48e52d563b1ab621cab314231be3b5dcb39afc87a718481ec18bd2b200e
-  rodauth (2.52.1) sha256=31f0f7357822349d539139130e7d5915486ba734181fe43417c03accae4ace72
+  rodauth (2.53.0) sha256=b4f96795d433eb14d0c2136b0d861f19949bd8b50f0d1c7b0f54ec00cc7edd77
   rodauth-model (0.5.0) sha256=005cd65498c9895ff3c10a44957448ae56d13aea166b5f2b3244062c21094c02
   rodauth-rails (2.2.4) sha256=677bca73885e8b200127da1c5dbbfb5cdf38c175567346678eebc5d7626257c7
   rubocop (1.93.0) sha256=cb675628d17fe21dfab42f84848040ca2785c22ee4df41c888bfc404f3e74684
@@ -523,7 +547,7 @@ CHECKSUMS
   rubocop-rails (2.38.0) sha256=6e2b7c532efa95e3050371bec20b8f5b025662acead8bc70ee31f0e3e6fa2f06
   rubocop-rails-omakase (1.1.0) sha256=2af73ac8ee5852de2919abbd2618af9c15c19b512c4cfc1f9a5d3b6ef009109d
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
-  rubyzip (3.9.0) sha256=e5087dd0f4604ae37a55b09b6f9fdc88b276e7c8fe057137591693da5639bf90
+  rubyzip (3.10.1) sha256=918180eeb9187e367c0fa1953f256b3e6e4a04e8c26651645bb3b3e097df117e
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
   selenium-webdriver (4.55.0) sha256=aa6eb3fc868e06fb34b0e754077090c80bef2e5e9c2f05e052b6dbbc42f47124
   sequel (5.111.1) sha256=0dfe8b7e2d517e195604e62a8e531b29c451ce749aabc02178828c33a95d8b06
@@ -546,7 +570,7 @@ CHECKSUMS
   websocket-extensions (0.3.0) sha256=1492aabd79218294b564e67e9ee6a90abdac1a2981d35a49848bbc39754f0752
   xpath (3.2.0) sha256=6dfda79d91bb3b949b947ecc5919f042ef2f399b904013eb3ef6d20dd3a4082e
   yaml (0.4.0) sha256=240e69d1e6ce3584d6085978719a0faa6218ae426e034d8f9b02fb54d3471942
-  zeitwerk (2.8.3) sha256=2c85125a8467ce069e20123d1e709a08955c9d29c118c25b46b7b7fafdbb92e5
+  zeitwerk (2.8.4) sha256=f400b6ff8361e23f594b17853d8a122a18a48666c8e7f68213db426b3b2681d2
 
 BUNDLED WITH
   4.1.4
